@@ -1,0 +1,36 @@
+Cocinero 2 preparó Pedido 2: Pizza Margarita
+Cocinero 3 preparó Pedido 3: Hamburguesa
+Cocinero 2 preparó Pedido 4: Sushi
+Cocinero 1 preparó Pedido 1: Paella
+Cocinero 3 preparó Pedido 5: Tacos
+Cocinero 2 preparó Pedido 6: Ensalada César
+Cocinero 1 preparó Pedido 1: Paella
+Cocinero 3 preparó Pedido 3: Hamburguesa
+Cocinero 2 preparó Pedido 2: Pizza Margarita
+Cocinero 2 preparó Pedido 6: Ensalada César
+Cocinero 1 preparó Pedido 4: Sushi
+Cocinero 3 preparó Pedido 5: Tacos
+Cocinero 3 preparó Pedido 3: Hamburguesa
+Cocinero 1 preparó Pedido 1: Paella
+Cocinero 2 preparó Pedido 2: Pizza Margarita
+Cocinero 3 preparó Pedido 4: Sushi
+Cocinero 1 preparó Pedido 5: Tacos
+Cocinero 2 preparó Pedido 6: Ensalada César
+Cocinero 3 preparó Pedido 3: Hamburguesa
+Cocinero 1 preparó Pedido 1: Paella
+Cocinero 2 preparó Pedido 2: Pizza Margarita
+Cocinero 3 preparó Pedido 4: Sushi
+Cocinero 1 preparó Pedido 5: Tacos
+Cocinero 2 preparó Pedido 6: Ensalada César
+Cocinero 1 preparó Pedido 1: Paella
+Cocinero 2 preparó Pedido 2: Pizza Margarita
+Cocinero 3 preparó Pedido 3: Hamburguesa
+Cocinero 2 preparó Pedido 5: Tacos
+Cocinero 1 preparó Pedido 4: Sushi
+Cocinero 3 preparó Pedido 6: Ensalada César
+Cocinero 1 preparó Pedido 1: Paella
+Cocinero 3 preparó Pedido 3: Hamburguesa
+Cocinero 2 preparó Pedido 2: Pizza Margarita
+Cocinero 1 preparó Pedido 4: Sushi
+Cocinero 3 preparó Pedido 5: Tacos
+Cocinero 2 preparó Pedido 6: Ensalada César
